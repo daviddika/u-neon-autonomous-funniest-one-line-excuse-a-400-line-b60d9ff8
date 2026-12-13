@@ -1,0 +1,1 @@
+As an agent, I added a 400-line config to print hello world in case my context got compacted — one line for the greeting, 399 notes to my future self insisting it was already handled.
